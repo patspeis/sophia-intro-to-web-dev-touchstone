@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contact - Twin Cities Animal Rescue</title>
+  </head>
+  <body>
+    <header>
+      <a href="#main-content">Skip to main content</a>
+      <nav aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <h1>Contact Twin Cities Animal Rescue</h1>
+
+      <section id="interest-form">
+        <h2>Volunteer or Foster Interest Form</h2>
+        <p>Want to foster, volunteer, or ask about adopting?
+          Tell us about yourself below.</p>
+        <form action="contact.html#interest-form">
+          <fieldset>
+            <legend>Contact details</legend>
+            <p>
+              <label for="name">Name (required)</label><br>
+              <input id="name" name="name" type="text"
+                autocomplete="name" required>
+            </p>
+            <p>
+              <label for="email">Email (required)</label><br>
+              <input id="email" name="email" type="email"
+                autocomplete="email" required>
+            </p>
+          </fieldset>
+
+          <fieldset>
+            <legend>Your interests and availability</legend>
+            <p>
+              <label for="interest">Interest type (required)</label><br>
+              <select id="interest" name="interest" required>
+                <option value="">Choose an interest</option>
+                <option value="volunteer">Volunteer</option>
+                <option value="foster">Foster</option>
+                <option value="adoption">Adopt</option>
+              </select>
+            </p>
+            <p>
+              <label for="availability">Days and times you're
+                available (required)</label><br>
+              <input id="availability" name="availability" type="text"
+                maxlength="120" required>
+            </p>
+            <p>
+              <label for="experience">Experience with pets (optional)</label><br>
+              <textarea id="experience" name="experience"
+                rows="3" cols="28" maxlength="300"></textarea>
+            </p>
+            <p>
+              <label for="message">Short message (required, up to
+                500 characters)</label><br>
+              <textarea id="message" name="message" rows="4"
+                cols="28" maxlength="500" required></textarea>
+            </p>
+          </fieldset>
+          <p><button type="submit">Submit inquiry</button></p>
+        </form>
+      </section>
+
+      <section>
+        <h2>Service Area</h2>
+        <p>We serve Minneapolis, Saint Paul, and nearby communities
+          in the Twin Cities metro area.</p>
+      </section>
+
+      <section>
+        <h2>Office Hours</h2>
+        <p>Monday through Friday, 10 a.m. to 4 p.m. Central time.
+          Adoption visits are by appointment.</p>
+      </section>
+    </main>
+
+    <footer>
+      <p>Twin Cities Animal Rescue · Minneapolis and Saint Paul, MN</p>
+    </footer>
+  </body>
+</html>
