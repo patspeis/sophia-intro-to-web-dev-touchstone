@@ -17,14 +17,14 @@ body {
   margin: 0;
   background-color: var(--off-white);
   color: var(--black);
-  font-family: Arial, sans-serif;
+  font-family: Calibri, sans-serif;
   line-height: 1.6;
 }
 
 h1,
 h2 {
   color: var(--green);
-  font-family: Georgia, serif;
+  font-family: Calibri, sans-serif;
   line-height: 1.2;
 }
 
