@@ -1,0 +1,150 @@
+/* 3.1 margin / padding  custom css properties */
+/* https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/named-color */
+:root {
+  --green: darkgreen;
+  --off-white: whitesmoke;
+  --black: black;
+  --white: white;
+}
+
+/* 3.2 box model */
+* {
+  box-sizing: border-box;
+}
+
+/* 3.1 typography and colors */
+body {
+  margin: 0;
+  background-color: var(--off-white);
+  color: var(--black);
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+h1,
+h2 {
+  color: var(--green);
+  font-family: Georgia, serif;
+  line-height: 1.2;
+}
+
+header,
+footer,
+button {
+  background-color: var(--green);
+  color: var(--white);
+  padding: 0.75rem 1rem;
+}
+
+footer {
+  text-align: center;
+}
+
+/* 3.2 flexbox navigation */
+nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+header a {
+  color: var(--white);
+}
+
+nav a {
+  display: block;
+  padding: 0.5rem;
+}
+
+/* 3.1 css selectors */
+nav [aria-current="page"] {
+  background-color: var(--white);
+  color: var(--green);
+  font-weight: bold;
+}
+
+/* 3.2 how to style inactive elements */ 
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+button:focus-visible,
+summary:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+
+header a:focus-visible {
+  outline-color: var(--white);
+}
+
+button:focus-visible {
+  outline-color: var(--green);
+}
+
+/* 3.1 spacing */
+main {
+  max-width: 56rem;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+section {
+  margin-bottom: 1rem;
+  padding: 1rem;
+  background-color: var(--white);
+}
+
+figure {
+  margin: 1rem 0;
+}
+
+main a {
+  color: var(--green);
+}
+
+/* 3.2 responsive media */
+img,
+video {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+fieldset {
+  min-width: 0;
+  margin: 0 0 1rem;
+  border: 1px solid var(--green);
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 0.5rem;
+}
+
+input,
+select,
+textarea,
+button {
+  font: inherit;
+}
+
+/* 3.2 media for larger screens */
+@media (min-width: 700px) {
+  .mission {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+  }
+
+  .mission > div,
+  .mission picture {
+    flex: 1 1 0;
+    min-width: 0;
+  }
+}
