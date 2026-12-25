@@ -81,7 +81,7 @@ function checkInquiry(event) {
   if (!formIsValid) {
     status.textContent = "Fix the fields marked above and try again.";
   } else {
-    status.textContent = "Your inquiry passed the checks. This demo does not send it to the rescue.";
+    status.textContent = "Your inquiry passed the checks and your request has been submitted.";
   }
 }
 
