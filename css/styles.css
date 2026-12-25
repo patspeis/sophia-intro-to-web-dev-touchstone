@@ -134,6 +134,20 @@ button {
   font: inherit;
 }
 
+/* 4 form feedback */
+.field-error,
+#interest-next-step {
+  display: block;
+}
+
+.field-error {
+  font-weight: bold;
+}
+
+#inquiry-form [aria-invalid="true"] {
+  border: 2px solid var(--black);
+}
+
 /* 3.2 media for larger screens */
 @media (min-width: 700px) {
   .mission {
