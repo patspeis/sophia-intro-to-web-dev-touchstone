@@ -112,9 +112,10 @@ for (let i = 0; i < requiredFields.length; i++) {
   });
 }
 
-/* use the form's own javascript instead of the browser's validation popups */
+/* check the fields when the submit button is activated */
+const submitButton = document.querySelector('#inquiry-form button[type="submit"]');
+submitButton.addEventListener("click", checkInquiry);
 form.addEventListener("submit", checkInquiry);
-form.setAttribute("novalidate", "");
 
 /* restore saved preferences when the page loads */
 restorePreferences();
